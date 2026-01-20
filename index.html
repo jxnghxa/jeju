@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>제주 1박 2일 가족여행 일정</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <h1 id="title">제주 1박 2일 가족여행</h1>
+        <div class="sub" id="subtitle"></div>
+        <div class="badges" id="badges"></div>
+      </div>
+      <div class="printbar">
+        <a class="btn printbtn" id="print" href="javascript:void(0)">인쇄 / PDF 저장</a>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="panel">
+        <div class="hd">
+          <h2>핵심 정보</h2>
+        </div>
+        <div class="bd">
+          <div class="kv" id="kv"></div>
+          <div class="footer" style="margin-top:10px">
+            • 이동시간은 대략치입니다(기상/정체에 따라 변동).<br/>
+            • 장소별 영업시간/휴무는 방문 전 네이버지도에서 최종 확인 권장.
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="hd">
+          <h2>일정 보기</h2>
+          <div class="tabs" id="tabs"></div>
+        </div>
+        <div class="bd">
+          <div class="note"><b>오늘의 동선</b> · <span id="dayTheme"></span></div>
+          <div class="note" id="dayNotes"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" style="margin-top:16px">
+      <div class="hd">
+        <h2>타임라인</h2>
+      </div>
+      <div class="bd">
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </div>
+
+    <div class="footer">
+      이 페이지는 정적(HTML) 사이트입니다. 공유 방법 예시: (1) 네이버 MYBOX/구글드라이브에 폴더 업로드 → 링크 공유, (2) GitHub Pages/Netlify/Vercel로 배포.
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
